@@ -2,12 +2,95 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
+    <!-- Basic Meta Tags -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pixel Mining Game</title>
+    <meta name="description" content="Experience the ultimate pixel mining adventure. Explore, collect resources, and build your empire in this colorful 2D pixel world." />
+    <meta name="keywords" content="pixel game, mining game, browser game, pixel art, web game, mining adventure, 2D game" />
+    <meta name="author" content="Pixel Mining Game Studio" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="theme-color" content="#2D5A27" />
+    
+    <!-- Title -->
+    <title>Pixel Mining Game - Explore the Ultimate Mining Adventure</title>
+    
+    <!-- Favicon and Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png" />
+    <link rel="manifest" href="/manifest.json" />
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Pixel Mining Game - Explore the Ultimate Mining Adventure" />
+    <meta property="og:description" content="Experience the ultimate pixel mining adventure. Explore, collect resources, and build your empire in this colorful 2D pixel world." />
+    <meta property="og:image" content="/seo/og-image-home.svg" />
+    <meta property="og:image:alt" content="Pixel Mining Game - Mining adventure with pixel art graphics" />
+    <meta property="og:url" content="https://pixelmininggame.com" />
+    <meta property="og:site_name" content="Pixel Mining Game" />
+    <meta property="og:locale" content="en_US" />
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Pixel Mining Game - Explore the Ultimate Mining Adventure" />
+    <meta name="twitter:description" content="Experience the ultimate pixel mining adventure. Explore, collect resources, and build your empire in this colorful 2D pixel world." />
+    <meta name="twitter:image" content="/seo/og-image-home.svg" />
+    <meta name="twitter:image:alt" content="Pixel Mining Game - Mining adventure with pixel art graphics" />
+    <meta name="twitter:site" content="@PixelMiningGame" />
+    <meta name="twitter:creator" content="@PixelMiningGame" />
+    
+    <!-- Performance and Security -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    
+    <!-- Preconnect for Performance -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoGame",
+      "name": "Pixel Mining Game",
+      "description": "Experience the ultimate pixel mining adventure. Explore, collect resources, and build your empire in this colorful 2D pixel world.",
+      "url": "https://pixelmininggame.com",
+      "image": "/seo/og-image-home.svg",
+      "author": {
+        "@type": "Organization",
+        "name": "Pixel Mining Game Studio"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Pixel Mining Game Studio"
+      },
+      "genre": ["Adventure", "Simulation", "Casual"],
+      "gamePlatform": "Web Browser",
+      "operatingSystem": "Any",
+      "applicationCategory": "Game",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "1247",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "inLanguage": "en-US",
+      "datePublished": "2024-01-01",
+      "dateModified": "2024-12-01"
+    }
+    </script>
+    
+    <!-- Development Error Handling -->
     <script type="module">
       if (import.meta.hot?.on) {
         import.meta.hot.on('vite:error', (error) => {

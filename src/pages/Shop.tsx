@@ -10,6 +10,7 @@ import { PIXEL_CLASSES, PICKAXE_TYPES, SHOP_CONFIG } from '../lib/constants';
 import { usePlayerInventory } from '../hooks/usePlayerInventory';
 import PixelButton from '../components/PixelButton';
 import { ShopItem, Pickaxe } from '../lib/types';
+import { SEOMetaManager } from '../components/SEOMetaManager';
 
 export const Shop: React.FC = () => {
   const { inventory, buyPickaxe, repairPickaxe, canAfford } = usePlayerInventory();
@@ -93,7 +94,9 @@ export const Shop: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-pixel-sky p-4">
+    <>
+      <SEOMetaManager pageType="shop" />
+      <div className="min-h-screen bg-pixel-sky p-4">
       {/* Retro Background Pattern */}
       <div className="fixed inset-0 opacity-10 pointer-events-none">
         <div className="w-full h-full" style={{
@@ -200,7 +203,8 @@ export const Shop: React.FC = () => {
           </Link>
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 };
 

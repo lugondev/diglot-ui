@@ -1,0 +1,72 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2D5A27;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B4513;stop-opacity:1" />
+    </linearGradient>
+    <pattern id="pixelPattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="rgba(255,255,255,0.1)"/>
+      <rect width="18" height="18" x="1" y="1" fill="transparent"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+  <rect width="1200" height="630" fill="url(#pixelPattern)"/>
+  
+  <!-- Title -->
+  <text x="600" y="200" text-anchor="middle" fill="#FFD700" font-family="monospace" font-size="48" font-weight="bold">
+    PIXEL MINING GAME
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="260" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="24">
+    Explore the Pixel Mining World
+  </text>
+  
+  <!-- Pixel art elements -->
+  <!-- Pickaxe -->
+  <g transform="translate(200, 350)">
+    <rect x="0" y="0" width="8" height="40" fill="#8B4513"/>
+    <rect x="8" y="0" width="24" height="8" fill="#C0C0C0"/>
+    <rect x="8" y="8" width="16" height="8" fill="#A0A0A0"/>
+  </g>
+  
+  <!-- Gems -->
+  <g transform="translate(400, 380)">
+    <rect x="0" y="8" width="8" height="8" fill="#FF0000"/>
+    <rect x="8" y="0" width="8" height="8" fill="#FF0000"/>
+    <rect x="16" y="8" width="8" height="8" fill="#FF0000"/>
+    <rect x="8" y="16" width="8" height="8" fill="#FF0000"/>
+  </g>
+  
+  <!-- Gold coins -->
+  <g transform="translate(800, 370)">
+    <circle cx="12" cy="12" r="12" fill="#FFD700"/>
+    <circle cx="32" cy="12" r="12" fill="#FFD700"/>
+    <circle cx="52" cy="12" r="12" fill="#FFD700"/>
+    <text x="12" y="17" text-anchor="middle" fill="#8B4513" font-family="monospace" font-size="12">$</text>
+    <text x="32" y="17" text-anchor="middle" fill="#8B4513" font-family="monospace" font-size="12">$</text>
+    <text x="52" y="17" text-anchor="middle" fill="#8B4513" font-family="monospace" font-size="12">$</text>
+  </g>
+  
+  <!-- Ground layers -->
+  <rect x="0" y="450" width="1200" height="40" fill="#8B4513"/>
+  <rect x="0" y="490" width="1200" height="40" fill="#654321"/>
+  <rect x="0" y="530" width="1200" height="40" fill="#4A4A4A"/>
+  <rect x="0" y="570" width="1200" height="60" fill="#2F2F2F"/>
+  
+  <!-- Scattered pixels for texture -->
+  <rect x="100" y="460" width="4" height="4" fill="#A0522D"/>
+  <rect x="300" y="470" width="4" height="4" fill="#A0522D"/>
+  <rect x="500" y="465" width="4" height="4" fill="#A0522D"/>
+  <rect x="700" y="475" width="4" height="4" fill="#A0522D"/>
+  <rect x="900" y="460" width="4" height="4" fill="#A0522D"/>
+  <rect x="1100" y="470" width="4" height="4" fill="#A0522D"/>
+  
+  <!-- Call to action -->
+  <text x="600" y="420" text-anchor="middle" fill="#87CEEB" font-family="monospace" font-size="20">
+    Start your mining adventure now!
+  </text>
+</svg>

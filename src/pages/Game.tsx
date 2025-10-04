@@ -24,6 +24,7 @@ import { HelpPanel } from '../components/HelpPanel';
 import { DigPopup } from '../components/DigPopup';
 import { DigAnimation } from '../components/DigAnimation';
 import { BiomeType, StructureType, GridCell } from '../lib/types';
+import { SEOMetaManager } from '../components/SEOMetaManager';
 
 // Helper function to convert Record<string, GridCell> to GridCell[][]
 const convertGridToArray = (gridRecord: Record<string, GridCell>): GridCell[][] => {
@@ -626,7 +627,9 @@ export const Game: React.FC = () => {
   }
 
   return (
-    <div className="min-h-screen bg-pixel-dirt game-container">
+    <>
+      <SEOMetaManager pageType="game" />
+      <div className="min-h-screen bg-pixel-dirt game-container">
       {/* Header */}
       <header className="bg-pixel-brown border-b-4 border-pixel-dark p-4">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
@@ -1163,7 +1166,8 @@ export const Game: React.FC = () => {
 
       {/* Tooltip */}
       <Tooltip tooltip={tooltip} />
-    </div>
+      </div>
+    </>
   );
 };
 

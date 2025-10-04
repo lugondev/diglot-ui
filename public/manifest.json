@@ -1,0 +1,50 @@
+{
+  "name": "Pixel Mining Game",
+  "short_name": "PixelMining",
+  "description": "Experience the ultimate pixel mining adventure. Explore, collect resources, and build your empire in this colorful 2D pixel world.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2D5A27",
+  "theme_color": "#2D5A27",
+  "orientation": "landscape-primary",
+  "categories": ["games", "entertainment"],
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icons/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/seo/og-image-game.svg",
+      "sizes": "1200x630",
+      "type": "image/svg+xml",
+      "form_factor": "wide",
+      "label": "Pixel Mining Game - Gameplay Screenshot"
+    }
+  ]
+}

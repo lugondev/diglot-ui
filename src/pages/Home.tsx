@@ -9,13 +9,16 @@ import { PIXEL_CLASSES } from '../lib/constants';
 import PixelButton from '../components/PixelButton';
 import { PixelTexture } from '../components/PixelSprite';
 import { useGameStorage, usePlayerStats } from '../hooks/useLocalStorage';
+import { SEOMetaManager } from '../components/SEOMetaManager';
 
 const Home: React.FC = () => {
   const { hasSavedGame, clearSavedGame } = useGameStorage();
   const { stats } = usePlayerStats();
 
   return (
-    <div className="min-h-screen bg-pixel-sky flex flex-col items-center justify-center p-4">
+    <>
+      <SEOMetaManager pageType="home" />
+      <div className="min-h-screen bg-pixel-sky flex flex-col items-center justify-center p-4">
       {/* Background Texture */}
       <div className="absolute inset-0 opacity-20">
         <div className="grid grid-cols-8 gap-0 h-full">
@@ -172,7 +175,8 @@ const Home: React.FC = () => {
           </p>
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 };
 

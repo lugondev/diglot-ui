@@ -1,0 +1,118 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#1a1a2e"/>
+  
+  <!-- Game interface mockup -->
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1200" height="60" fill="#16213e"/>
+  
+  <!-- Title -->
+  <text x="600" y="35" text-anchor="middle" fill="#FFD700" font-family="monospace" font-size="24" font-weight="bold">
+    PIXEL MINING GAME - PLAY NOW
+  </text>
+  
+  <!-- Left sidebar - Tools -->
+  <rect x="20" y="80" width="200" height="500" fill="#0f3460" stroke="#4a90e2" stroke-width="2"/>
+  <text x="120" y="110" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="16">TOOLS</text>
+  
+  <!-- Tool icons -->
+  <g transform="translate(40, 130)">
+    <!-- Pickaxe -->
+    <rect x="0" y="0" width="40" height="40" fill="#2a2a2a" stroke="#4a90e2"/>
+    <rect x="8" y="8" width="4" height="20" fill="#8B4513"/>
+    <rect x="12" y="8" width="16" height="4" fill="#C0C0C0"/>
+    
+    <!-- Shovel -->
+    <rect x="50" y="0" width="40" height="40" fill="#2a2a2a" stroke="#4a90e2"/>
+    <rect x="58" y="8" width="4" height="20" fill="#8B4513"/>
+    <rect x="62" y="8" width="8" height="8" fill="#8B4513"/>
+    
+    <!-- Drill -->
+    <rect x="100" y="0" width="40" height="40" fill="#2a2a2a" stroke="#4a90e2"/>
+    <rect x="108" y="8" width="8" height="16" fill="#666666"/>
+    <rect x="116" y="12" width="8" height="8" fill="#FF4444"/>
+  </g>
+  
+  <!-- Stats panel -->
+  <rect x="40" y="200" width="160" height="120" fill="#2a2a2a" stroke="#4a90e2"/>
+  <text x="120" y="220" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12">STATS</text>
+  <text x="50" y="240" fill="#87CEEB" font-family="monospace" font-size="10">Gold: 1,250</text>
+  <text x="50" y="255" fill="#87CEEB" font-family="monospace" font-size="10">Gems: 45</text>
+  <text x="50" y="270" fill="#87CEEB" font-family="monospace" font-size="10">Level: 12</text>
+  <text x="50" y="285" fill="#87CEEB" font-family="monospace" font-size="10">Depth: 150m</text>
+  <text x="50" y="300" fill="#87CEEB" font-family="monospace" font-size="10">Energy: 85%</text>
+  
+  <!-- Main game area -->
+  <rect x="240" y="80" width="720" height="500" fill="#0f3460" stroke="#4a90e2" stroke-width="2"/>
+  
+  <!-- Mining area visualization -->
+  <g transform="translate(260, 100)">
+    <!-- Sky -->
+    <rect x="0" y="0" width="680" height="80" fill="#87CEEB"/>
+    
+    <!-- Ground layers -->
+    <rect x="0" y="80" width="680" height="60" fill="#8B4513"/>
+    <rect x="0" y="140" width="680" height="60" fill="#654321"/>
+    <rect x="0" y="200" width="680" height="60" fill="#4A4A4A"/>
+    <rect x="0" y="260" width="680" height="60" fill="#2F2F2F"/>
+    <rect x="0" y="320" width="680" height="60" fill="#1a1a1a"/>
+    <rect x="0" y="380" width="680" height="80" fill="#0a0a0a"/>
+    
+    <!-- Player character (pixel art) -->
+    <g transform="translate(320, 60)">
+      <rect x="0" y="0" width="8" height="8" fill="#FFDBAC"/> <!-- head -->
+      <rect x="0" y="8" width="8" height="12" fill="#4169E1"/> <!-- body -->
+      <rect x="-2" y="10" width="4" height="8" fill="#FFDBAC"/> <!-- left arm -->
+      <rect x="6" y="10" width="4" height="8" fill="#FFDBAC"/> <!-- right arm -->
+      <rect x="0" y="20" width="4" height="8" fill="#654321"/> <!-- left leg -->
+      <rect x="4" y="20" width="4" height="8" fill="#654321"/> <!-- right leg -->
+    </g>
+    
+    <!-- Scattered resources -->
+    <rect x="100" y="160" width="8" height="8" fill="#FFD700"/> <!-- gold -->
+    <rect x="200" y="220" width="8" height="8" fill="#FF0000"/> <!-- ruby -->
+    <rect x="400" y="280" width="8" height="8" fill="#0000FF"/> <!-- sapphire -->
+    <rect x="500" y="340" width="8" height="8" fill="#00FF00"/> <!-- emerald -->
+    <rect x="600" y="400" width="8" height="8" fill="#800080"/> <!-- amethyst -->
+  </g>
+  
+  <!-- Right sidebar - Minimap -->
+  <rect x="980" y="80" width="200" height="200" fill="#0f3460" stroke="#4a90e2" stroke-width="2"/>
+  <text x="1080" y="110" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="16">MINIMAP</text>
+  
+  <!-- Minimap content -->
+  <g transform="translate(990, 120)">
+    <rect x="0" y="0" width="180" height="150" fill="#1a1a2e"/>
+    <!-- Simplified terrain -->
+    <rect x="0" y="30" width="180" height="20" fill="#8B4513"/>
+    <rect x="0" y="50" width="180" height="20" fill="#654321"/>
+    <rect x="0" y="70" width="180" height="20" fill="#4A4A4A"/>
+    <rect x="0" y="90" width="180" height="20" fill="#2F2F2F"/>
+    <rect x="0" y="110" width="180" height="40" fill="#1a1a1a"/>
+    <!-- Player position -->
+    <rect x="88" y="28" width="4" height="4" fill="#FF0000"/>
+  </g>
+  
+  <!-- Inventory -->
+  <rect x="980" y="300" width="200" height="280" fill="#0f3460" stroke="#4a90e2" stroke-width="2"/>
+  <text x="1080" y="330" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="16">INVENTORY</text>
+  
+  <!-- Inventory grid -->
+  <g transform="translate(990, 340)">
+    <rect x="0" y="0" width="30" height="30" fill="#2a2a2a" stroke="#4a90e2"/>
+    <rect x="35" y="0" width="30" height="30" fill="#2a2a2a" stroke="#4a90e2"/>
+    <rect x="70" y="0" width="30" height="30" fill="#2a2a2a" stroke="#4a90e2"/>
+    <rect x="105" y="0" width="30" height="30" fill="#2a2a2a" stroke="#4a90e2"/>
+    <rect x="140" y="0" width="30" height="30" fill="#2a2a2a" stroke="#4a90e2"/>
+    
+    <!-- Some items -->
+    <rect x="5" y="5" width="20" height="20" fill="#FFD700"/> <!-- gold -->
+    <rect x="40" y="5" width="20" height="20" fill="#FF0000"/> <!-- ruby -->
+    <rect x="75" y="5" width="20" height="20" fill="#8B4513"/> <!-- wood -->
+  </g>
+  
+  <!-- Action text -->
+  <text x="600" y="610" text-anchor="middle" fill="#87CEEB" font-family="monospace" font-size="18">
+    Dig deeper, find treasures, become the ultimate miner!
+  </text>
+</svg>

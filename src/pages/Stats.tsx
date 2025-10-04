@@ -10,6 +10,7 @@ import { usePlayerStats, useHighScores } from '../hooks/useLocalStorage';
 import GameStats from '../components/GameStats';
 import PixelButton from '../components/PixelButton';
 import { PixelTexture } from '../components/PixelSprite';
+import { SEOMetaManager } from '../components/SEOMetaManager';
 
 export const Stats: React.FC = () => {
   const { stats, resetStats } = usePlayerStats();
@@ -23,7 +24,9 @@ export const Stats: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-pixel-sky">
+    <>
+      <SEOMetaManager pageType="stats" />
+      <div className="min-h-screen bg-pixel-sky">
       {/* Background Texture */}
       <div className="absolute inset-0 opacity-10">
         <div className="grid grid-cols-10 gap-0 h-full">
@@ -234,7 +237,8 @@ export const Stats: React.FC = () => {
           )}
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 };
 
