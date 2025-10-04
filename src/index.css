@@ -1,0 +1,200 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Pixel art global styles */
+:root {
+  font-family: 'Press Start 2P', 'Courier New', 'Monaco', monospace;
+  line-height: 1.4;
+  font-weight: 400;
+  
+  /* Disable font smoothing for pixel-perfect text */
+  font-synthesis: none;
+  text-rendering: optimizeSpeed;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: unset;
+  
+  /* Disable image smoothing for pixel art */
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  
+  /* Retro color palette */
+  --retro-bg: #0f0f23;
+  --retro-panel: #1a1a2e;
+  --retro-border: #16213e;
+  --retro-text: #e94560;
+  --retro-accent: #f39c12;
+  --retro-success: #27ae60;
+  --retro-warning: #f39c12;
+  --retro-danger: #e74c3c;
+}
+
+/* Pixel art base styles */
+@layer base {
+  * {
+    /* Disable text selection for game elements */
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+  
+  body {
+    @apply bg-pixel-ui-bg font-pixel text-pixel-white;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+  
+  /* Disable smooth scrolling for pixel feel */
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Pixel art component styles */
+@layer components {
+  /* Pixel button style */
+  .pixel-btn {
+    @apply font-pixel font-bold text-pixel-white bg-pixel-dirt border-pixel-4 border-pixel-black;
+    @apply px-pixel-16 py-pixel-8 cursor-pointer transition-none;
+    @apply hover:bg-pixel-dirt-light active:bg-pixel-dirt-dark;
+    @apply focus:outline-none focus:ring-2 focus:ring-pixel-white;
+    
+    /* Chunky pixel border effect */
+    box-shadow: 
+      inset 2px 2px 0px rgba(255, 255, 255, 0.3),
+      inset -2px -2px 0px rgba(0, 0, 0, 0.3);
+  }
+  
+  .pixel-btn:active {
+    box-shadow: 
+      inset -2px -2px 0px rgba(255, 255, 255, 0.3),
+      inset 2px 2px 0px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Pixel panel/container style */
+  .pixel-panel {
+    @apply bg-pixel-dirt border-pixel-4 border-pixel-black;
+    @apply p-pixel-16;
+    
+    box-shadow: 
+      inset 2px 2px 0px rgba(255, 255, 255, 0.2),
+      inset -2px -2px 0px rgba(0, 0, 0, 0.4),
+      4px 4px 0px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Game grid cell style - optimized for 100x100 */
+  .pixel-cell {
+    width: 8px;
+    height: 8px;
+    border: 1px solid #333;
+    cursor: pointer;
+    transition: none;
+    position: relative;
+    overflow: hidden;
+    
+    /* Pixel-perfect positioning */
+    image-rendering: pixelated;
+    image-rendering: -moz-crisp-edges;
+    image-rendering: crisp-edges;
+  }
+  
+  .pixel-cell:hover {
+    border-color: #fff;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+    transform: scale(1.1);
+    z-index: 10;
+  }
+  
+  .pixel-cell.dug {
+    background-color: #2c1810;
+    box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.8);
+  }
+  
+  .pixel-cell.undug {
+    background-color: #8B4513;
+    box-shadow: 
+      inset 1px 1px 0px rgba(255, 255, 255, 0.2),
+      inset -1px -1px 0px rgba(0, 0, 0, 0.4);
+  }
+  
+  /* Retro grid container */
+  .retro-grid {
+    background: linear-gradient(45deg, var(--retro-bg) 25%, transparent 25%),
+                linear-gradient(-45deg, var(--retro-bg) 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, var(--retro-bg) 75%),
+                linear-gradient(-45deg, transparent 75%, var(--retro-bg) 75%);
+    background-size: 4px 4px;
+    background-position: 0 0, 0 2px, 2px -2px, -2px 0px;
+    border: 4px solid var(--retro-border);
+    box-shadow: 
+      0 0 20px rgba(233, 69, 96, 0.3),
+      inset 0 0 20px rgba(0, 0, 0, 0.5);
+  }
+  
+  /* Pixel text styles */
+  .pixel-text-lg {
+    @apply font-pixel text-2xl font-bold;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.8);
+  }
+  
+  .pixel-text-md {
+    @apply font-pixel text-lg font-bold;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.8);
+  }
+  
+  .pixel-text-sm {
+    @apply font-pixel text-base;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.6);
+  }
+  
+  /* Pixel score display */
+  .pixel-score {
+    @apply pixel-text-md text-pixel-gold;
+    @apply bg-pixel-black border-pixel-2 border-pixel-gold;
+    @apply px-pixel-8 py-pixel-4;
+    
+    box-shadow: 
+      0 0 4px rgba(255, 215, 0, 0.5),
+      inset 1px 1px 0px rgba(255, 255, 255, 0.2);
+  }
+  
+  /* Pixel toolbar */
+  .pixel-toolbar {
+    @apply pixel-panel flex items-center justify-between;
+    @apply fixed top-0 left-0 right-0 z-50;
+    @apply bg-pixel-ui-bg border-b-pixel-4 border-pixel-black;
+  }
+}
+
+/* Pixel art utility classes */
+@layer utilities {
+  /* Disable image smoothing */
+  .pixel-crisp {
+    image-rendering: pixelated;
+    image-rendering: -moz-crisp-edges;
+    image-rendering: crisp-edges;
+  }
+  
+  /* Pixel-perfect positioning */
+  .pixel-perfect {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+  }
+  
+  /* Chunky shadow effects */
+  .pixel-shadow-sm {
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.8);
+  }
+  
+  .pixel-shadow-md {
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.8);
+  }
+  
+  .pixel-shadow-lg {
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.8);
+  }
+}
